@@ -1,0 +1,18 @@
+# GeoData is large binary/geodata files - download separately (see README)
+GeoData/
+
+# Output
+pangea_cities.json
+
+# Installer
+Miniconda3-latest-MacOSX-arm64.sh
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+
+# macOS
+.DS_Store
